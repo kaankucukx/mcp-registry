@@ -1,0 +1,23 @@
+name: loftwind
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: analytics
+  tags:
+    - analytics
+    - seo
+    - marketing
+    - productivity
+    - remote
+about:
+  title: Loftwind
+  description: Your weekly growth plan built from your own Search Console and Analytics data. See this week's tasks, mark them done, check a site and connect Google data sources from your assistant.
+  icon: https://loftwind.com/icon-512.png
+remote:
+  transport_type: streamable-http
+  url: https://api.loftwind.com/mcp
+oauth:
+  - provider: loftwind
+    secret: loftwind.personal_access_token
+    env: LOFTWIND_PERSONAL_ACCESS_TOKEN
